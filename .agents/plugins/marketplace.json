@@ -22,7 +22,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/josuemarlique/showme.git",
-        "sha": "9cc0d06f778a2dc9b64810c157fae8ae2b20a7e9"
+        "sha": "cb79906ac3e4f3a68d166dc58579869bf77e3a57"
       },
       "policy": {
         "installation": "AVAILABLE",

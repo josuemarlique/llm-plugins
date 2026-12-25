@@ -32,10 +32,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/josuemarlique/showme.git",
-        "sha": "9cc0d06f778a2dc9b64810c157fae8ae2b20a7e9"
+        "sha": "cb79906ac3e4f3a68d166dc58579869bf77e3a57"
       },
       "description": "Review agent-generated HTML in a local browser: point at elements, annotate text, and send feedback back to the agent instead of reading a wall of text.",
-      "version": "0.1.64",
+      "version": "0.1.65",
       "category": "productivity",
       "tags": [
         "html",
